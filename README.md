@@ -2,7 +2,7 @@
   <a href="https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/">
     <picture>
       <source media="(max-width: 560px)" srcset="media/poster-phone.jpg">
-      <img width="100%" src="media/poster-wide.jpg" alt="Play Tuk Tuk Tales 1.5 • The Living Night Market. Miso tosses noodles by the lanterns of Bangkok.">
+      <img width="100%" src="media/poster-wide.jpg" alt="Play Tuk Tuk Tales 1.6 • From Wok to Table. Miso tosses noodles by the lanterns of Bangkok.">
     </picture>
   </a>
 </p>
@@ -10,17 +10,17 @@
 <h1 align="center"><a href="https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/">Play Tuk Tuk Tales</a></h1>
 
 <p align="center">
-  <strong>The Living Night Market · 20 regulars · 30 Thai dishes · 8 shifts</strong><br>
+  <strong>From Wok to Table · 30 Thai dishes · 20 regulars · 6 new ways to play</strong><br>
   A 3D cooking, table service and driving game by <a href="https://github.com/KonlavachMengsuwan"><strong>Konlavach Mengsuwan</strong></a>
 </p>
 
 <p align="center">
-  <a href="#play-offline">Play offline</a> · <a href="#first-shift">First shift</a> · <a href="#meet-the-regulars">Regulars</a> · <a href="#the-menu">Menu</a> · <a href="#bangkok-by-tuk-tuk">Bangkok</a> · <a href="#controls">Controls</a> · <a href="#share-the-game">QR &amp; posters</a>
+  <a href="#play-offline">Play offline</a> · <a href="#first-shift">First shift</a> · <a href="#choose-your-shift">Shifts</a> · <a href="#meet-the-regulars">Regulars</a> · <a href="#the-menu">Menu</a> · <a href="#bangkok-by-tuk-tuk">Bangkok</a> · <a href="#controls">Controls</a> · <a href="#share-the-game">QR &amp; posters</a>
 </p>
 
-Chai has one letter left in his mailbag. There’s no address, just a drawing of a cat. Do you show him your paw print, find him a shady seat or share a coconut bite? While you decide, Mali waves you over. She’d like a bowl of Tom Yum and a tall Thai iced tea.
+Chai’s finished his postal round, and he’s hungry. He’d love Pad Kra Pao with a crispy fried egg. Can you get the edges to crackle while the basil pork sizzles in the next pan? Give him a cat-shaped scoop of rice and see what he asks for next.
 
-[![Chai and Mali wave from the first shared table at the Bangkok market](media/living-open.jpg)](https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/)
+[![Serving Chai Pad Kra Pao with a crispy fried egg and cat-shaped rice in first person](media/chef-reach.jpg)](https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/)
 
 **[Open the game on a phone, tablet or computer](https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/)** in a modern browser with WebGL. Use touch, a mouse or a keyboard. No installation or account required.
 
@@ -38,13 +38,50 @@ Chai has one letter left in his mailbag. There’s no address, just a drawing of
 
 Saves are local. The installed app may have its own progress, so use the same icon each time. If your device removes the offline files, reopen the app online and tap **Try again** if prompted. Clearing site data can erase your saves.
 
-**Already installed?** Open the app online, let it finish updating, then close and reopen it. Look for **The Living Night Market** on the title screen. Your existing QR code still works.
+**Already installed?** Open the app online, let it finish updating, then close and reopen it. Look for **From Wok to Table** on the title screen. Your existing QR code still works.
 
 [Share the illustrated installation guide](media/install-guide.jpg)
 
 ## First shift
 
-**Choose Shifts → Waiter** for your first walk between the tables. The kitchen cooks while you look after the guests. If you have a saved shift from 1.4, it opens in **Classic**. Choose **Stall → Shifts** to change roles in the middle of dinner.
+Start with **Cook for Chai** or **Shifts → Chef’s Hands**. Leave the difficulty on **Relaxed** for gentle heat and unlimited time with your guest. Choose **Meet Chai**, answer his question, then **Take order → Write on ticket**. The gold button takes you to the kitchen.
+
+| 1 · Mince the garlic | 2 · Baste the egg |
+|:---:|:---:|
+| [![Miso minces crushed garlic on the prep board](media/chef-chop.jpg)](media/chef-chop.jpg) | [![Basting the egg while the wok bubbles on the left](media/chef-baste.jpg)](media/chef-baste.jpg) |
+| **3 · Taste and adjust** | **4 · Shape the rice** |
+| [![A tasting spoon, sauce bottle and six flavour indicators](media/chef-taste.jpg)](media/chef-taste.jpg) | [![The finished plate with cat-shaped rice](media/chef-plated.jpg)](media/chef-plated.jpg) |
+
+1. **At the board**, wash the basil and crush the garlic. Swipe down in even strokes to mince it. When you need a closer look, hold **I** or the magnifier.
+2. **At the stove**, turn the heat dial and stir in circles. When the egg pan opens, tap the rim, pull the shell apart and sweep the spoon over the white twice. Lift the egg while the marker is in the mint band. Flick up to toss the pork.
+3. **At the pass**, taste a spoonful. Drag up on the right to tilt the bottle or tap **Pour**. Taste again before adding more. Choose **Plate**, pick a rice shape and arrange the food. Turn the plate and wipe the rim. Use **Style** to save a favourite layout.
+4. **At the table**, pick up the tray and choose **Serve Chai**. Slide the plate up onto his mat and swipe across to lay cutlery. Hold to refill his glass and release in the mint band. Listen for his extra request before you collect payment.
+5. **After dinner**, count out the change, clear the plate and wipe the table. Follow the gold button to the sink. Scrape, scrub and rinse the dishes, then close the shift to read your results.
+
+## Choose your shift
+
+Each 1.6 shift keeps its own dinner. Your coins, friendships and restaurant travel with you. To return to an earlier market save, choose **Resume 1.5 stall** on the title screen.
+
+| Under Shifts | What to try |
+|---|---|
+| Chef’s Hands | Take Chai’s order, cook it yourself and bring it to his table. |
+| Master Waiter | Let the kitchen cook. Balance the tray and look after Chai and Mali. |
+| One-Man Restaurant | Juggle three guests, two burners and all the washing up on your own. |
+| Midnight ASMR | Hear rain on the awning and the clink of dishes with no music or deadlines. |
+| Thai Culinary Academy | Earn training badges and take Chai’s service practical. |
+| Chef’s Table | Invite a regular for three courses and settle one bill after dessert. Try Chai’s papaya salad, basil pork and banana roti. |
+
+### Workshop
+
+| Thai tea with boba | Banana roti |
+|:---:|:---:|
+| ![Pearls under iced Thai milk tea with a striped straw](media/chef-boba-final.jpg) | ![Slicing banana onto stretched roti dough](media/chef-roti-2a.jpg) |
+
+Choose **Workshop** to practise nine drinks and seven desserts. Stir condensed milk through Thai tea, squeeze lime into butterfly pea lemonade or fold a banana roti on the griddle. Try to earn three stars on each recipe.
+
+### The original night market
+
+**Shifts → Waiter** opens the earlier table service game. Chai has a letter with no address, just a drawing of a cat. While you’re helping him, Mali waves you over. She’d like a bowl of Tom Yum and a tall Thai iced tea.
 
 | 1 · Meet Chai | 2 · Collect both orders |
 |:---:|:---:|
@@ -78,7 +115,7 @@ flowchart TD
     class G,R coral
 ```
 
-### Pick your evening
+### The eight original roles
 
 | Shift | Your job |
 |---|---|
@@ -202,16 +239,19 @@ Open **Stall → Till** to see how much is left after ingredients and rent. Clos
 ## Controls
 
 <p align="center">
-  <img src="media/phone-meet.jpg" width="31%" alt="Choosing a reply on a phone">
-  <img src="media/phone-serve.jpg" width="31%" alt="Serving Chai in first person">
-  <img src="media/phone-pay.jpg" width="31%" alt="Making change at the table">
+  <img src="media/handheld-chop.jpg" width="31%" alt="Mincing garlic on a phone">
+  <img src="media/handheld-baste.jpg" width="31%" alt="Basting an egg on a phone">
+  <img src="media/handheld-serve.jpg" width="31%" alt="Serving Chai in first person">
 </p>
 
-**On a phone** use the arrow pad or tap your destination. Swipe down to chop, hold to pour, draw circles to stir and flick up to toss. The gold action button helps with individual steps. Turn the phone sideways for more room on the road.
+**On a phone**, drag the joystick or tap your destination. The original stall uses an arrow pad. Swipe down to chop, hold to pour, draw circles to stir and flick up to toss. The gold action button helps with individual steps. Turn the phone sideways for more room on the road.
+
+**On the title screen**, tap the difficulty below the menu for **Chef settings**. Choose Performance, Balanced or Cinematic graphics, change Miso’s cuffs, turn off camera sway or try spatial sound with headphones. A new difficulty takes effect when you start a fresh dinner.
 
 | At the stall | Keys | Tap or click |
 |---|---|---|
-| Walk | W A S D | Arrow pad or tap the floor |
+| Walk | W A S D | Joystick, arrow pad or tap the floor |
+| Inspect food | Hold I or right mouse button | Hold magnifier |
 | Look around | Arrows | Drag the view |
 | Camera | C | Camera icon |
 | Steady tray | Z | Steady |
@@ -235,7 +275,7 @@ Open **Stall → Till** to see how much is left after ingredients and rent. Clos
 | Park or get in | F | Park & walk / Get in |
 | Lights and wipers | L / V | Light and wiper icons |
 
-**Taking a break?** Choose **Pause → Save & return to title**. Next time, open the same link in the same browser and choose **Resume my stall**. Saves live on that device. Switching browsers or clearing site data can leave you without your progress.
+**Taking a break?** Choose **Pause → Save & return to title**. Next time, open the same link in the same browser and choose your saved role under **Shifts**. Saves live on that device. Switching browsers or clearing site data can leave you without your progress.
 
 ## Share the game
 
@@ -248,7 +288,7 @@ Open **Stall → Till** to see how much is left after ingredients and rent. Clos
 <details>
 <summary>Credits and offline play</summary>
 
-**Tuk Tuk Tales 1.5 • The Living Night Market** is a game by [Konlavach Mengsuwan](https://github.com/KonlavachMengsuwan). The characters and streets are fictional. The screenshots and gameplay preview come from the game. The cover illustration was created with OpenAI image generation. Sound effects from OpenAI Sound are mixed with procedural Web Audio.
+**Tuk Tuk Tales 1.6 • From Wok to Table** is a game by [Konlavach Mengsuwan](https://github.com/KonlavachMengsuwan). The characters and streets are fictional. The screenshots and gameplay preview come from the game. The cover illustration was created with OpenAI image generation. Sound effects from OpenAI Sound are mixed with procedural Web Audio.
 
 The game, art, fonts and sounds are bundled in [index.html](index.html). For offline play on a computer, download that file and open it in a WebGL browser. The downloaded copy has its own save. Three.js and its rounded box geometry use the MIT license. Manrope and Lilita One use the SIL Open Font License. License texts are included in the game.
 
