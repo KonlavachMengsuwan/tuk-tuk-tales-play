@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="#first-shift">First shift</a> · <a href="#the-menu">Menu</a> · <a href="#bangkok-by-tuk-tuk">Bangkok</a> · <a href="#controls">Controls</a> · <a href="#share-the-game">QR &amp; posters</a>
+  <a href="#play-offline">Play offline</a> · <a href="#first-shift">First shift</a> · <a href="#the-menu">Menu</a> · <a href="#bangkok-by-tuk-tuk">Bangkok</a> · <a href="#controls">Controls</a> · <a href="#share-the-game">QR &amp; posters</a>
 </p>
 
 Chai likes the edges of his fried egg crispy. Mali wants a bowl of Tom Yum and a tall Thai iced tea. The egg starts to sizzle just as you reach for the condensed milk. Which order do you check first?
@@ -26,6 +26,22 @@ Chai likes the edges of his fried egg crispy. Mali wants a bowl of Tom Yum and a
 </p>
 
 **[Open the game on a phone, tablet or computer](https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/)** in a modern browser with WebGL. Use touch, a mouse or a keyboard. No installation or account required.
+
+## Play offline
+
+<img src="icons/apple-touch-icon.png" alt="Miso in a chef’s hat, the Tuk Tuk Tales app icon" align="right" width="72">
+
+**Take Miso with you.** Open the [game link](https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/) while online and tap **Install** on the title screen. If a chat app opened the link, switch to your regular browser first.
+
+- **[iPhone · Safari](https://support.apple.com/guide/iphone/iph42ab2f3a7/ios)** — Tap **Share → Add to Home Screen**. Enable **Open as Web App** if shown, then tap **Add**.
+- **[Android · Chrome](https://support.google.com/chrome/answer/9658361?hl=en&co=GENIE.Platform%3DAndroid)** — Choose **Install Tuk Tuk Tales** when offered. Or open **⋮** and choose **Install and create shortcut** or **Add to Home screen**, then **Install**.
+- **Computer** — In Chrome or Edge, use the install icon in the address bar when available.
+
+**Before going offline**, launch the new Miso icon once while connected. Wait for **Ready offline** on the title screen. You can now cook, drive and run your stall without Wi-Fi or mobile data.
+
+Saves are local. The installed app may have its own progress, so use the same icon each time. If your device removes the offline files, reopen the app online and tap **Try again** if prompted. Clearing site data can erase your saves.
+
+[Share the illustrated installation guide](media/install-guide.jpg)
 
 ## First shift
 
@@ -170,7 +186,7 @@ Open **Till** to see how much is left after ingredients and rent. Closing the sh
 <p align="center">
   <a href="https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/"><img width="190" src="media/play-qr.png" alt="Scan to open Tuk Tuk Tales on a phone"></a><br>
   <strong><a href="https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/">konlavachmengsuwan.github.io/tuk-tuk-tales-play/</a></strong><br><br>
-  <a href="media/poster-phone.jpg">Phone poster</a> · <a href="media/poster-wide.jpg">Wide poster</a> · <a href="media/play-qr.png">QR code</a>
+  <a href="media/install-guide.jpg">Install guide</a> · <a href="media/poster-phone.jpg">Phone poster</a> · <a href="media/poster-wide.jpg">Wide poster</a> · <a href="media/play-qr.png">QR code</a>
 </p>
 
 <details>
