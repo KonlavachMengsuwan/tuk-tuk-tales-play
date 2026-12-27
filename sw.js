@@ -2,9 +2,9 @@
 'use strict'
 const home = self.registration.scope
 const prefix = 'tuk-tuk-tales|' + home + '|'
-const release = prefix + 'OlwgPVL1XNQsaQiCbaAJJjMtL9yIbnCW2+QyTNG2cz4='
+const release = prefix + '9Z0DQzk0ypORIyClGrmXl4fWLqMo5oM4AVyHzGS+PMw='
 const files = {
-  "./": "sha256-vBTXBDA53gy/OLX5WVOWpnxXh+qyPOhSv9tOJfQup74=",
+  "./": "sha256-/C2hB+oT8T/BtcZ4AX/7/NLHUaxn/YPz+C7hZyyy2ok=",
   "./manifest.webmanifest": "sha256-FWqDwgyohq9IX1Zn6CSLnLbD+pa16fDgD30pODFfipo=",
   "./icons/apple-touch-icon.png": "sha256-m+MGgeeHdcxJpg+Tzp3qMf/OS09a1wgPViF73ZMCmis=",
   "./icons/icon-192.png": "sha256-PS2fdriPxO55h8ztSaiMZ00Wj5QY3fZ0CMnBs1BtlHY=",

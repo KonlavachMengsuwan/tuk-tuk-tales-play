@@ -2,7 +2,7 @@
   <a href="https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/">
     <picture>
       <source media="(max-width: 560px)" srcset="media/poster-phone.jpg">
-      <img width="100%" src="media/poster-wide.jpg" alt="Play Tuk Tuk Tales 1.4 • The Night Market. Miso tosses noodles by the lanterns of Bangkok.">
+      <img width="100%" src="media/poster-wide.jpg" alt="Play Tuk Tuk Tales 1.5 • The Living Night Market. Miso tosses noodles by the lanterns of Bangkok.">
     </picture>
   </a>
 </p>
@@ -10,20 +10,17 @@
 <h1 align="center"><a href="https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/">Play Tuk Tuk Tales</a></h1>
 
 <p align="center">
-  <strong>One little tuk-tuk. Two hungry guests. Thirty Thai dishes.</strong><br>
-  A 3D cooking and driving game by <a href="https://github.com/KonlavachMengsuwan"><strong>Konlavach Mengsuwan</strong></a>
+  <strong>The Living Night Market · 20 regulars · 30 Thai dishes · 8 shifts</strong><br>
+  A 3D cooking, table service and driving game by <a href="https://github.com/KonlavachMengsuwan"><strong>Konlavach Mengsuwan</strong></a>
 </p>
 
 <p align="center">
-  <a href="#play-offline">Play offline</a> · <a href="#first-shift">First shift</a> · <a href="#the-menu">Menu</a> · <a href="#bangkok-by-tuk-tuk">Bangkok</a> · <a href="#controls">Controls</a> · <a href="#share-the-game">QR &amp; posters</a>
+  <a href="#play-offline">Play offline</a> · <a href="#first-shift">First shift</a> · <a href="#meet-the-regulars">Regulars</a> · <a href="#the-menu">Menu</a> · <a href="#bangkok-by-tuk-tuk">Bangkok</a> · <a href="#controls">Controls</a> · <a href="#share-the-game">QR &amp; posters</a>
 </p>
 
-Chai likes the edges of his fried egg crispy. Mali wants a bowl of Tom Yum and a tall Thai iced tea. The egg starts to sizzle just as you reach for the condensed milk. Which order do you check first?
+Chai has one letter left in his mailbag. There’s no address, just a drawing of a cat. Do you show him your paw print, find him a shady seat or share a coconut bite? While you decide, Mali waves you over. She’d like a bowl of Tom Yum and a tall Thai iced tea.
 
-<p align="center">
-  <a href="https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/"><img src="media/first-night.webp" width="680" alt="Gameplay preview of the night market, the hot wok, Thai iced tea and table service"></a><br>
-  <em>From an empty wok to the first dinner rush. Tap the preview to play.</em>
-</p>
+[![Chai and Mali wave from the first shared table at the Bangkok market](media/living-open.jpg)](https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/)
 
 **[Open the game on a phone, tablet or computer](https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/)** in a modern browser with WebGL. Use touch, a mouse or a keyboard. No installation or account required.
 
@@ -41,18 +38,85 @@ Chai likes the edges of his fried egg crispy. Mali wants a bowl of Tom Yum and a
 
 Saves are local. The installed app may have its own progress, so use the same icon each time. If your device removes the offline files, reopen the app online and tap **Try again** if prompted. Clearing site data can erase your saves.
 
+**Already installed?** Open the app online, let it finish updating, then close and reopen it. Look for **The Living Night Market** on the title screen. Your existing QR code still works.
+
 [Share the illustrated installation guide](media/install-guide.jpg)
 
 ## First shift
 
-Choose **Open my stall**. Start in **Relaxed** so the guests will wait while you learn the kitchen.
+**Choose Shifts → Waiter** for your first walk between the tables. The kitchen cooks while you look after the guests. If you have a saved shift from 1.4, it opens in **Classic**. Choose **Stall → Shifts** to change roles in the middle of dinner.
 
-![Miso between the two tables at the tuk-tuk kitchen. Chai and Mali have ordered and Somchai is waiting.](media/night-stall.jpg)
+| 1 · Meet Chai | 2 · Collect both orders |
+|:---:|:---:|
+| ![Chai tells you about a mysterious letter](media/living-meet.jpg) | ![Carrying Pad Kra Pao, Tom Yum and tea on one tray](media/living-tray.jpg) |
+| **3 · Serve the table** | **4 · Top up the water** |
+| ![Chai sees his dinner arriving](media/living-serve.jpg) | ![Pouring water while Chai eats his crispy egg](media/living-refill.jpg) |
 
-1. **Meet Chai.** Tap his ticket, pick a reply and choose **Express** to go straight to the wok. Choose **By hand** if you want to pick the basil, mince the pork and steam the rice yourself.
-2. **Get the egg going.** Add garlic, chilli and pork. Tap **Crack egg** or press **E**. Switch to Mali’s ticket and start her soup. The other pan keeps cooking.
-3. **Watch the tickets.** Tap **Thai tea** to mix Mali’s drink. If Chai’s egg turns crisp, switch back and lift it. You can finish stirring the tea when you return.
-4. **Serve and reset.** Taste, season and plate. Choose **Tray** and serve the guest by name. After dinner, clear the seat and open **Tickets → In line** to welcome Somchai.
+1. Tap **Meet Chai**, choose a reply, then **Take order → Write on ticket**. Do the same for Mali.
+2. Wait until both plates are ready. **Pick up tray** walks you to the till and loads both meals. When walking yourself, turn slowly or tap **Steady** to protect the tea.
+3. Choose **Serve Chai → Set down meal**. Bring Mali her dinner within 55 seconds of the first plate for a shared dinner bonus.
+4. Watch for a water request. Refill the glass, give the correct change after dinner, then slide the cloth across each table or tap **Wipe table** three times. Someone is already waiting for a seat.
+
+```mermaid
+flowchart TD
+    G([Greet the guests]) --> O[Write the tickets]
+    O --> K{Who cooks?}
+    K -->|Waiter| W[Kitchen team]
+    K -->|Living market| L[You cook and mix drinks]
+    W --> T[Load the tray]
+    L --> T
+    T --> P[Serve the party]
+    P --> B[Refill water and give change]
+    B --> C[Clear the table]
+    C --> R([Read the reviews])
+    C --> G
+    classDef amber fill:#ffcf63,stroke:#995219,color:#132539
+    classDef mint fill:#b0ede1,stroke:#147c75,color:#132539
+    classDef coral fill:#ffd0c0,stroke:#b34931,color:#132539
+    class O,K,L,W amber
+    class T,P,B,C mint
+    class G,R coral
+```
+
+### Pick your evening
+
+| Shift | Your job |
+|---|---|
+| Living market | Do the whole service, from the first hello to the last plate. |
+| Waiter | Let the kitchen cook while you chat, carry trays and handle bills. |
+| Chef | Work the pans while the floor team handles orders and tables. |
+| Friendship story | Invite a regular and earn extra hearts by listening. |
+| Rush hour | Take on more guests and cook at Master difficulty. |
+| Festival | Choose an event and try for double festival coins. |
+| Cozy | Serve at your own pace with automatic tray balance. |
+| Classic | Revisit the original overhead shift with automatic payment. |
+
+## Meet the regulars
+
+Visit **Stall → Friends** after dinner. At two hearts a guest has a request. At four they share a family recipe you can feature next shift. At five there’s a gift waiting for you.
+
+<details>
+<summary>Open the illustrated guide to all 20 regulars</summary>
+
+[![Portraits of the twenty market regulars and their occupations](media/regulars.jpg)](media/regulars.jpg)
+
+</details>
+
+**Stall → Reviews** shows the last 24 meals. Guests rate food quality, authenticity, speed, friendliness, cleanliness and atmosphere. A four-star average after at least three meals brings an extra guest next shift.
+
+![Mali remembers that everyone got to eat together while the food was hot](media/living-reviews.jpg)
+
+### Take a walk before the rush
+
+The afternoon market opens at four. Listen for the rain, watch the lanterns come on and follow the crowd as the clock moves towards eleven.
+
+- **Market** takes you to eight neighbours. Visit Boba Junction for a free topping that earns two extra coins per drink. Trade plating tips with Maki Bay for a bonus on two-star dishes and better.
+- **Stall → Groups** lets you plan dinner for two or a family of up to four as you expand. Look for stars beside the guests who belong together.
+- **Stall → Festival** opens ten events. Try the karaoke chorus, decorate a birthday cake or serve hot meals through a downpour.
+
+## At the burners
+
+Choose **Living market** to cook and serve. After writing the order, open Chai’s ticket. **By hand** lets you pick the basil, mince the pork and steam the rice. **Express** takes you straight to the wok. Crack the egg, then switch to Mali’s soup or mix her tea. Keep an eye on Chai’s pan so you can lift the egg while the edges are crisp.
 
 | Chai’s crispy egg | Mali’s Tom Yum |
 |:---:|:---:|
@@ -60,30 +124,12 @@ Choose **Open my stall**. Start in **Relaxed** so the guests will wait while you
 | **Thai iced tea** | **The finished plate** |
 | ![Pouring condensed milk at the cold counter](media/night-tea.jpg) | ![Pad Kra Pao with cat-shaped rice and a fried egg](media/thai-souvenir.jpg) |
 
-### Two tickets, one chef
+<p align="center">
+  <a href="https://konlavachmengsuwan.github.io/tuk-tuk-tales-play/"><img src="media/first-night.webp" width="680" alt="Gameplay preview of the night market, the hot wok, Thai iced tea and table service"></a><br>
+  <em>Classic shift · From an empty wok to the first dinner rush.</em>
+</p>
 
-```mermaid
-flowchart TD
-    Open([Open my stall]) --> A[Chai · Seat 1]
-    Open --> B[Mali · Seat 2]
-    A --> W[Stir-fry basil pork]
-    W --> E[Lift the crisp egg]
-    B --> S[Simmer Tom Yum]
-    S --> T[Mix Thai iced tea]
-    E --> C[Serve Chai]
-    T --> M[Serve Mali]
-    C --> Clean[Clear both seats]
-    M --> Clean
-    Clean --> L([Float a light])
-    classDef amber fill:#ffcf63,stroke:#995219,color:#132539
-    classDef mint fill:#b0ede1,stroke:#147c75,color:#132539
-    classDef coral fill:#ffd0c0,stroke:#b34931,color:#132539
-    class A,W,E,C amber
-    class B,S,T,M mint
-    class Open,L coral
-```
-
-**A little festival secret** · On Loy Krathong night, serve two meals and clear both places. Tap the festival name and choose **Float a light** for 24 extra coins.
+**A little festival secret** · On Loy Krathong night, serve two meals and clear both places. Tap **Loy Krathong → Float a light** to launch a lantern and earn 24 coins in a regular shift.
 
 ![Warm lanterns floating above the kitchen after the Loy Krathong challenge](media/night-festival.jpg)
 
@@ -99,8 +145,8 @@ flowchart TD
 |---|---|
 | Learn the basics | **Academy** has six lessons and a three-course final. |
 | Invent a house special | **Thai Kitchen → Creative** lets you add up to three twists, name your dish and set its price. Feature it through **Stall → Specials**. |
-| Meet the regulars | **Stall → Friends** tracks seven guests. Earn two hearts to unlock a personal request. |
-| Follow the food trail | **Story** takes you to seven night markets. Collect a travel stamp after three orders at each stop. |
+| Meet the regulars | **Stall → Friends** shows favourite dishes, drinks and memories. |
+| Follow the food trail | **Shifts → Travel story** takes you to seven night markets. Collect a travel stamp after three orders at each stop. |
 
 ## Bangkok by tuk-tuk
 
@@ -136,7 +182,7 @@ flowchart TD
 
 ## From two seats to a rooftop
 
-Open **Till** to see how much is left after ingredients and rent. Closing the shift collects your profit and ends unfinished orders. Spend your coins at **Stall → Upgrades**. A fridge cuts food costs, a heat guard buys time at the stove and lanterns earn better tips.
+Open **Stall → Till** to see how much is left after ingredients and rent. Closing the shift collects your profit and ends unfinished orders. Spend your coins at **Stall → Upgrades**. A fridge cuts food costs, a heat guard buys time at the stove and lanterns earn better tips.
 
 | Venue | Seats | Expansion cost |
 |---|---:|---:|
@@ -147,12 +193,18 @@ Open **Till** to see how much is left after ingredients and rent. Closing the sh
 | Riverside restaurant | 24 | 440 coins |
 | Bangkok rooftop | 32 | 700 coins |
 
+### Make it yours
+
+**Stall → Staff** lets you hire and train a waiter, assistant chef, drink specialist, cleaner, delivery rider and musician. Try the drink specialist first if you keep missing the perfect moment to lift the egg.
+
+**Stall → Design** lets you name your stall, choose a table layout and change the floor, screens, awning, uniforms, tuk-tuk trim and sign. Add lanterns and orchids, then use **Stall → Photo** to save a picture without the controls.
+
 ## Controls
 
 <p align="center">
-  <img src="media/phone-stall.jpg" width="31%" alt="Touch controls and two tickets on a phone">
-  <img src="media/phone-egg.jpg" width="31%" alt="Cracking the egg in portrait view">
-  <img src="media/phone-tea.jpg" width="31%" alt="Stirring the Thai iced tea on a phone">
+  <img src="media/phone-meet.jpg" width="31%" alt="Choosing a reply on a phone">
+  <img src="media/phone-serve.jpg" width="31%" alt="Serving Chai in first person">
+  <img src="media/phone-pay.jpg" width="31%" alt="Making change at the table">
 </p>
 
 **On a phone** use the arrow pad or tap your destination. Swipe down to chop, hold to pour, draw circles to stir and flick up to toss. The gold action button helps with individual steps. Turn the phone sideways for more room on the road.
@@ -160,11 +212,15 @@ Open **Till** to see how much is left after ingredients and rent. Closing the sh
 | At the stall | Keys | Tap or click |
 |---|---|---|
 | Walk | W A S D | Arrow pad or tap the floor |
+| Look around | Arrows | Drag the view |
+| Camera | C | Camera icon |
+| Steady tray | Z | Steady |
+| Visit neighbours | M | Market |
 | Interact | Enter | Guest or station |
 | Next action | Space | Gold button |
 | Crack or lift the egg | E | Egg pan |
 | Change order | 1–9 | Ticket tabs |
-| Tickets, drinks, till | J, B, T | Bottom toolbar |
+| Tickets, drinks, till | J, B, T | Tickets, Drinks, coin counter |
 | Return to stall | Q | Store icon |
 | Pause | Esc | Pause button |
 
@@ -192,7 +248,7 @@ Open **Till** to see how much is left after ingredients and rent. Closing the sh
 <details>
 <summary>Credits and offline play</summary>
 
-**Tuk Tuk Tales 1.4 • The Night Market** is a game by [Konlavach Mengsuwan](https://github.com/KonlavachMengsuwan). The characters and streets are fictional. The screenshots and gameplay preview come from the game. The cover illustration was created with OpenAI image generation. Sound effects from OpenAI Sound are mixed with procedural Web Audio.
+**Tuk Tuk Tales 1.5 • The Living Night Market** is a game by [Konlavach Mengsuwan](https://github.com/KonlavachMengsuwan). The characters and streets are fictional. The screenshots and gameplay preview come from the game. The cover illustration was created with OpenAI image generation. Sound effects from OpenAI Sound are mixed with procedural Web Audio.
 
 The game, art, fonts and sounds are bundled in [index.html](index.html). For offline play on a computer, download that file and open it in a WebGL browser. The downloaded copy has its own save. Three.js and its rounded box geometry use the MIT license. Manrope and Lilita One use the SIL Open Font License. License texts are included in the game.
 
